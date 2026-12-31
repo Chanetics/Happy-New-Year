@@ -18,15 +18,12 @@ const churchLetter = [
 // Midnight, January 1, 2027, Philippine time
 const target = new Date("2027-01-01T00:00:00+08:00").getTime();
 
-// For testing: add ?test to the end of the link to unlock right away
-const testMode = new URLSearchParams(location.search).has("test");
-
 const $ = (id) => document.getElementById(id);
 const openBtn = $("open-btn");
 const pad = (n) => String(n).padStart(2, "0");
 
 function tick() {
-  const left = testMode ? 0 : Math.max(0, target - Date.now());
+  const left = Math.max(0, target - Date.now());
   const s = Math.ceil(left / 1000);
 
   $("days").textContent = Math.floor(s / 86400);
