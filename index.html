@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy New Year, my love ♡</title>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital@0;1&family=League+Spartan:wght@600&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="effects" aria-hidden="true"></div>
+
+  <!-- PAGE 1: COUNTDOWN -->
+  <main id="countdown-page" class="page">
+    <h1 class="script-title">countdown 'til new year</h1>
+
+    <div class="timer">
+      <div class="unit"><span id="days">0</span><small>DAYS</small></div>
+      <b>:</b>
+      <div class="unit"><span id="hours">00</span><small>HOURS</small></div>
+      <b>:</b>
+      <div class="unit"><span id="minutes">00</span><small>MINUTES</small></div>
+      <b>:</b>
+      <div class="unit"><span id="seconds">00</span><small>SECONDS</small></div>
+    </div>
+
+    <p class="tagline">miles apart, but counting down together</p>
+    <button id="open-btn" disabled>open your new year surprise ♡</button>
+    <p id="hint">the button unlocks at midnight</p>
+  </main>
+
+  <!-- PAGE 2: SURPRISE -->
+  <main id="surprise-page" class="page" hidden>
+    <!-- Photos are in the "picture" folder next to this file -->
+    <div class="photos">
+      <figure class="polaroid left">
+        <div class="frame"><span>happynewyear1.jpg</span><img src="picture/happynewyear1.jpg" alt="us" onerror="this.remove()"></div>
+      </figure>
+      <figure class="polaroid middle">
+        <div class="frame"><span>happynewyear2.jpg</span><img src="picture/happynewyear2.jpg" alt="us" onerror="this.remove()"></div>
+      </figure>
+      <figure class="polaroid right">
+        <div class="frame"><span>happynewyear3.jpg</span><img src="picture/happynewyear3.jpg" alt="us" onerror="this.remove()"></div>
+      </figure>
+    </div>
+
+    <h2 class="greeting">HAPPY NEW YEAR TO<br>MY FAV PERSON :&gt; ❤️</h2>
+
+    <section id="letter" class="letter"></section>
+    <button id="memories-btn" hidden>next ♡</button>
+  </main>
+
+  <!-- PAGE 3: MEMORIES (photos: picture/church1.jpg to church10.jpg) -->
+  <main id="memories-page" class="page" hidden>
+    <h2 class="memories-title">Our Church Together</h2>
+    <p class="memories-sub">going to church with you is my fav memory so far ♡</p>
+    <div class="heart">
+      <div class="tile t1"><span>church1</span><img src="picture/church1.jpg" alt="our memory 1" onerror="this.remove()"></div>
+      <div class="tile t2"><span>church2</span><img src="picture/church2.jpg" alt="our memory 2" onerror="this.remove()"></div>
+      <div class="tile t3"><span>church3</span><img src="picture/church3.jpg" alt="our memory 3" onerror="this.remove()"></div>
+      <div class="tile t4"><span>church4</span><img src="picture/church4.jpg" alt="our memory 4" onerror="this.remove()"></div>
+      <div class="tile t5"><span>church5</span><img src="picture/church5.jpg" alt="our memory 5" onerror="this.remove()"></div>
+      <div class="tile t6"><span>church6</span><img src="picture/church6.jpg" alt="our memory 6" onerror="this.remove()"></div>
+      <div class="tile t7"><span>church7</span><img src="picture/church7.jpg" alt="our memory 7" onerror="this.remove()"></div>
+      <div class="tile t8"><span>church8</span><img src="picture/church8.jpg" alt="our memory 8" onerror="this.remove()"></div>
+      <div class="tile t9"><span>church9</span><img src="picture/church9.jpg" alt="our memory 9" onerror="this.remove()"></div>
+      <div class="tile t10"><span>church10</span><img src="picture/church10.jpg" alt="our memory 10" onerror="this.remove()"></div>
+    </div>
+    <section id="church-letter" class="letter"></section>
+    <button id="home-btn" class="pill" hidden>home ⌂</button>
+  </main>
+
+  <!-- PAGE 4: LAST SLIDE -->
+  <main id="home-page" class="page" hidden>
+    <h2 class="home-title">HAPPY <br class="narrow">NEW YEAR<span class="year">2027</span>MY FAV <br class="narrow">PERSON ❤️</h2>
+    <svg class="stars" aria-hidden="true"><circle cx="32.4%" cy="9.4%" r="1.6"/><circle cx="4.8%" cy="50.9%" r="0.7"/><circle cx="36.6%" cy="3.6%" r="1.6"/><circle cx="21.5%" cy="5.3%" r="1"/><circle cx="7.0%" cy="5.6%" r="1"/><circle cx="5.9%" cy="35.1%" r="0.7"/><circle cx="63.1%" cy="36.1%" r="0.7"/><circle cx="57.7%" cy="24.6%" r="0.7"/><circle cx="4.7%" cy="53.2%" r="1"/><circle cx="41.9%" cy="33.5%" r="1.6"/><circle cx="30.8%" cy="50.6%" r="0.7"/><circle cx="10.3%" cy="35.4%" r="0.7"/><circle cx="37.2%" cy="34.0%" r="0.7"/><circle cx="56.4%" cy="38.4%" r="1"/><circle cx="68.0%" cy="26.5%" r="1"/><circle cx="46.6%" cy="57.3%" r="1"/><circle cx="30.0%" cy="49.3%" r="1.6"/><circle cx="78.0%" cy="5.1%" r="1"/><circle cx="52.5%" cy="54.3%" r="1.6"/><circle cx="44.9%" cy="37.8%" r="0.7"/><circle cx="11.8%" cy="25.9%" r="1"/><circle cx="15.2%" cy="30.3%" r="0.7"/><circle cx="96.2%" cy="4.8%" r="1.6"/><circle cx="57.3%" cy="54.3%" r="1"/><circle cx="34.0%" cy="21.7%" r="1"/><circle cx="58.0%" cy="28.3%" r="0.7"/><circle cx="94.5%" cy="29.4%" r="1.6"/><circle cx="6.5%" cy="45.3%" r="1"/><circle cx="64.7%" cy="61.6%" r="1"/><circle cx="28.5%" cy="23.9%" r="1.6"/><circle cx="34.7%" cy="58.3%" r="1"/><circle cx="16.8%" cy="7.3%" r="0.7"/><circle cx="21.8%" cy="17.8%" r="1.6"/><circle cx="24.8%" cy="24.2%" r="1"/><circle cx="8.1%" cy="27.8%" r="1.6"/><circle cx="27.8%" cy="8.5%" r="1"/><circle cx="86.4%" cy="17.3%" r="1"/><circle cx="98.6%" cy="42.3%" r="1"/><circle cx="95.8%" cy="9.4%" r="0.7"/><circle cx="15.1%" cy="40.8%" r="0.7"/><circle cx="48.5%" cy="36.5%" r="1"/><circle cx="28.2%" cy="9.0%" r="1.6"/><circle cx="36.9%" cy="35.1%" r="0.7"/><circle cx="69.0%" cy="32.0%" r="1.6"/><circle cx="65.5%" cy="45.9%" r="1"/><circle cx="90.0%" cy="48.4%" r="1.6"/><circle cx="79.8%" cy="24.3%" r="1"/><circle cx="39.4%" cy="29.9%" r="1"/><circle cx="6.2%" cy="4.2%" r="0.7"/><circle cx="44.1%" cy="6.8%" r="1.6"/><circle cx="5.3%" cy="0.0%" r="0.7"/><circle cx="53.7%" cy="58.8%" r="1.6"/><circle cx="2.6%" cy="54.2%" r="1.6"/><circle cx="37.6%" cy="39.3%" r="1"/><circle cx="60.2%" cy="29.4%" r="0.7"/><circle cx="84.9%" cy="61.6%" r="1"/><circle cx="48.0%" cy="19.3%" r="0.7"/><circle cx="10.2%" cy="21.2%" r="1"/><circle cx="47.9%" cy="42.9%" r="1.6"/><circle cx="2.3%" cy="59.0%" r="1.6"/><circle cx="36.2%" cy="42.8%" r="0.7"/><circle cx="75.8%" cy="18.5%" r="1.6"/><circle cx="86.3%" cy="43.2%" r="1"/><circle cx="51.8%" cy="56.3%" r="1"/><circle cx="77.2%" cy="33.0%" r="1.6"/><circle cx="33.0%" cy="13.8%" r="0.7"/><circle cx="80.6%" cy="50.7%" r="1.6"/><circle cx="80.3%" cy="12.4%" r="1"/><circle cx="35.6%" cy="1.8%" r="0.7"/><circle cx="79.0%" cy="29.3%" r="0.7"/><circle cx="69.3%" cy="59.3%" r="1"/><circle cx="80.9%" cy="44.8%" r="1"/><circle cx="95.5%" cy="22.6%" r="0.7"/><circle cx="10.2%" cy="29.1%" r="1"/><circle cx="20.4%" cy="38.7%" r="1.6"/><circle cx="84.0%" cy="29.7%" r="1.6"/><circle cx="34.4%" cy="39.9%" r="1.6"/><circle cx="12.0%" cy="24.1%" r="1.6"/><circle cx="75.0%" cy="29.6%" r="0.7"/><circle cx="43.4%" cy="39.4%" r="0.7"/><circle cx="80.1%" cy="60.2%" r="1"/><circle cx="46.3%" cy="46.1%" r="0.7"/><circle cx="72.5%" cy="10.5%" r="0.7"/><circle cx="2.8%" cy="36.6%" r="1"/><circle cx="80.7%" cy="9.1%" r="1.6"/><circle cx="98.0%" cy="40.8%" r="1"/><circle cx="15.6%" cy="34.0%" r="0.7"/><circle cx="1.4%" cy="60.2%" r="1.6"/><circle cx="10.3%" cy="46.5%" r="0.7"/><circle cx="43.4%" cy="54.0%" r="0.7"/></svg>
+    <canvas id="city" aria-hidden="true"></canvas>
+    <svg class="scene" viewBox="300 150 200 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+      <path fill="#c9788a" d="M352 262h96l44 38h-184z"/>
+      <path stroke="#8e3a52" stroke-width="2" d="M340 272h120M326 284h148"/>
+      <g fill="#e8b88a"><path d="M359 206l2 -24l15 13zM397 206l-2 -24l-15 13z"/><circle cx="378" cy="212" r="21"/><ellipse cx="378" cy="250" rx="24" ry="28"/></g><path d="M360 227q18 10 36 0l2 8q-20 11 -40 0z" fill="#e0527a"/>
+      <g fill="#f5f1ee"><path d="M403 206l2 -24l15 13zM441 206l-2 -24l-15 13z"/><circle cx="422" cy="212" r="21"/><ellipse cx="422" cy="250" rx="24" ry="28"/></g><path d="M404 227q18 10 36 0l2 8q-20 11 -40 0z" fill="#e0527a"/>
+      <path d="M401 204c-6 -9 -18 1 -1 12c17 -11 5 -21 -1 -12" fill="#ff6f91" transform="translate(0 -26)"/>
+    </svg>
+  </main>
+
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
